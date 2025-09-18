@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+langchain
+python-multipart
+aiofiles
+pydantic
+markdown

@@ -5,3 +5,12 @@ python-multipart
 aiofiles
 pydantic
 markdown
+ollama
+# 替换faiss-cpu为windows兼容的向量存储库
+sentence-transformers==2.2.2
+numpy==1.24.4
+pandas
+scikit-learn
+# 其他必要依赖
+typing-extensions
+websockets
